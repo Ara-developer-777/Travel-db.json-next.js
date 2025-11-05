@@ -1,0 +1,86 @@
+.Packages {
+  padding: 4rem 5%;
+  min-height: 100vh;
+}
+
+.Packages .heading {
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 2rem;
+  font-weight: 700;
+  color: rgb(0, 119, 119);
+  position: relative;
+  margin-bottom: 50px;
+  font-family: "Poppins", sans-serif;
+  border-bottom: 3px solid rgb(0, 119, 119);
+}
+
+.Packages .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.Packages .container .item {
+  position: relative;
+  flex: 1 1 20rem;
+  height: 20rem;
+  overflow: hidden;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.Packages .container .item .discount {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  top: 1rem;
+  right: 1rem;
+  padding-top: 15px;
+  font-size: 1rem;
+  text-align: center;
+  font-weight: 700;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  z-index: 3;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.Packages .container .item .content {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 119, 119, 0.719);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.6s ease;
+  font-weight: 800;
+  font-family: "Poppins", sans-serif;
+}
+
+.Packages .container .item:hover .content {
+  background-color: white;
+  color: rgb(0, 119, 119);
+  border-bottom: 1px solid gray;
+}
+
+.Packages .container .item .title {
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.item .heart-icon {
+    font-size: 20px;
+  color: white;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.item:hover .heart-icon {
+  color: rgba(0, 119, 119, 0.719);
+}

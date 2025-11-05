@@ -1,0 +1,448 @@
+{
+  "logo": {
+    "id": 1,
+    "image": "/header/logo.png"
+  },
+
+  "navbar": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Home",
+      "route": "/"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "title": "Packages",
+      "route": "/packages"
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "title": "Services",
+      "route": "/services"
+    },
+    {
+      "id": 4,
+      "lang": "en",
+      "title": "About",
+      "route": "/about"
+    },
+    {
+      "id": 5,
+      "lang": "en",
+      "title": "Contact",
+      "route": "/contact"
+    },
+    {
+      "id": 6,
+      "lang": "am",
+      "title": "Գլխավոր",
+      "route": "/"
+    },
+    {
+      "id": 7,
+      "lang": "am",
+      "title": "Փաթեթներ",
+      "route": "/packages"
+    },
+    {
+      "id": 8,
+      "lang": "am",
+      "title": "Ծառայություններ",
+      "route": "/services"
+    },
+    {
+      "id": 9,
+      "lang": "am",
+      "title": "Մեր մասին",
+      "route": "/about"
+    },
+    {
+      "id": 10,
+      "lang": "am",
+      "title": "Կապ",
+      "route": "/contact"
+    }
+  ],
+
+  "langs": [
+    {
+      "id": 1,
+      "code": "en"
+    },
+    {
+      "id": 2,
+      "code": "am"
+    }
+  ],
+
+  "footer": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "TRAVEL",
+      "credit": "Created by Ara Minasyan | all rights reserved!",
+      "social_links": [
+        {
+          "id": 1,
+          "image": "/footer/facebook.svg",
+          "url": "https://www.facebook.com/?locale=ru_RU"
+        },
+        {
+          "id": 2,
+          "image": "/footer/instagram.svg",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": 3,
+          "image": "/footer/twitter.svg",
+          "url": "https://x.com/"
+        },
+        {
+          "id": 4,
+          "image": "/footer/telegram.svg",
+          "url": "https://telegram.com/"
+        }
+      ],
+      "contact": [
+        {
+          "id": 1,
+          "image": "/footer/viber.svg",
+          "text": "+374 77 77 77"
+        },
+        {
+          "id": 2,
+          "image": "/footer/location.svg",
+          "text": "Sevan"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "TRAVEL",
+      "credit": "Ստեղծվել է Արա Մինասյանի կողմից | Բոլոր իրավունքները պաշտպանված են!",
+      "social_links": [
+        {
+          "id": 1,
+          "image": "/footer/facebook.svg",
+          "url": "https://www.facebook.com/?locale=ru_RU"
+        },
+        {
+          "id": 2,
+          "image": "/footer/instagram.svg",
+          "url": "https://www.instagram.com/"
+        },
+        {
+          "id": 3,
+          "image": "/footer/twitter.svg",
+          "url": "https://x.com/"
+        },
+        {
+          "id": 4,
+          "image": "/footer/telegram.svg",
+          "url": "https://telegram.com/"
+        }
+      ],
+      "contact": [
+        {
+          "id": 1,
+          "image": "/footer/viber.svg",
+          "text": "+374 77 77 77"
+        },
+        {
+          "id": 2,
+          "image": "/footer/location.svg",
+          "text": "Sevan"
+        }
+      ]
+    }
+  ],
+
+  "homepage_slider": [
+    {
+      "id": 1,
+      "image": "./slider/slide1.jpg"
+    },
+    {
+      "id": 2,
+      "image": "./slider/slide2.jpg"
+    },
+    {
+      "id": 3,
+      "image": "./slider/slide3.jpg"
+    }
+  ],
+
+  "homepage_packages_heading": [
+    {
+      "id": "1",
+      "lang": "en",
+      "title": "Packages"
+    },
+    {
+      "id": "2",
+      "lang": "am",
+      "title": "Փաթեթներ"
+    }
+  ],
+
+  "homepage_packages": [
+    {
+      "id": "1",
+      "lang": "en",
+      "discount": "10%",
+      "image": "/packages/batumi.webp",
+      "title": "Batumi",
+      "price": 12.99
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "discount": "15%",
+      "image": "/packages/chicago.jpg",
+      "title": "Chicago",
+      "price": 15.49
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "discount": "20%",
+      "image": "/packages/gongkong.jpg",
+      "title": "Hong Kong",
+      "price": 13.99
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "discount": "15%",
+      "image": "/packages/maldivi.jpg",
+      "title": "Maldives",
+      "price": 14.99
+    },
+    {
+      "id": "5",
+      "lang": "en",
+      "discount": "30%",
+      "image": "/packages/singapur.jpg",
+      "title": "Singapore",
+      "price": 10.99
+    },
+    {
+      "id": "6",
+      "lang": "en",
+      "discount": "15%",
+      "image": "/packages/sydney.webp",
+      "title": "Sydney",
+      "price": 16.49
+    },
+    {
+      "id": "7",
+      "lang": "en",
+      "discount": "10%",
+      "image": "/packages/tailand.webp",
+      "title": "Thailand",
+      "price": 14.99
+    },
+    {
+      "id": "8",
+      "lang": "en",
+      "discount": "25%",
+      "image": "/packages/venecia.jpg",
+      "title": "Venice",
+      "price": 17.99
+    },
+
+    {
+      "id": "10",
+      "lang": "am",
+      "discount": "10%",
+      "image": "/packages/batumi.webp",
+      "title": "Բաթումի",
+      "price": 12.99
+    },
+    {
+      "id": "11",
+      "lang": "am",
+      "discount": "15%",
+      "image": "/packages/chicago.jpg",
+      "title": "Շիկագո",
+      "price": 15.49
+    },
+    {
+      "id": "12",
+      "lang": "am",
+      "discount": "20%",
+      "image": "/packages/gongkong.jpg",
+      "title": "Հոնգ Կոնգ",
+      "price": 13.99
+    },
+    {
+      "id": "13",
+      "lang": "am",
+      "discount": "15%",
+      "image": "/packages/maldivi.jpg",
+      "title": "Մալդիվներ",
+      "price": 14.99
+    },
+    {
+      "id": "14",
+      "lang": "am",
+      "discount": "30%",
+      "image": "/packages/singapur.jpg",
+      "title": "Սինգապուր",
+      "price": 10.99
+    },
+    {
+      "id": "15",
+      "lang": "am",
+      "discount": "15%",
+      "image": "/packages/sydney.webp",
+      "title": "Սիդնեյ",
+      "price": 16.49
+    },
+    {
+      "id": "16",
+      "lang": "am",
+      "discount": "10%",
+      "image": "/packages/tailand.webp",
+      "title": "Թայլանդ",
+      "price": 14.99
+    },
+    {
+      "id": "17",
+      "lang": "am",
+      "discount": "25%",
+      "image": "/packages/venecia.jpg",
+      "title": "Վենետիկ",
+      "price": 17.99
+    }
+  ],
+
+  "homepage_details": [
+    {
+      "id": 1,
+      "lang": "en",
+      "description": "Before organizing the event, it is important to clearly define its purpose. Then, a detailed budget should be prepared, including all major expenses. In addition, it is advisable to have a contingency fund in case of unexpected costs or changes."
+    },
+    {
+      "id": 1,
+      "lang": "am",
+      "description": "Նախքան միջոցառման կազմակերպումը, անհրաժեշտ է կազմել մանրամասն բյուջե, որտեղ ներառված կլինեն բոլոր հիմնական ծախսերը։ Բացի դրանից, ցանկալի է ունենալ պահուստային ֆոնդ՝ անսպասելի ծախսերի կամ փոփոխությունների դեպքում"
+    }
+  ],
+
+  "homepage_gallery_heading": [
+    {
+      "id": "1",
+      "lang": "en",
+      "title": "Gallery"
+    },
+    {
+      "id": "2",
+      "lang": "am",
+      "title": "Նկարներ"
+    }
+  ],
+
+  "homepage_gallery": [
+    {
+      "id": "1",
+      "lang": "en",
+      "discount": "15%",
+      "image": "/gallery/chicago.jpg",
+      "title": "Beauty places",
+      "description": "Beauty places"
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "discount": "20%",
+      "image": "/gallery/gongkong.jpg",
+      "title": "Beauty places",
+      "description": "Beauty places"
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "discount": "15%",
+      "image": "/gallery/maldivi.jpg",
+      "title": "Beauty places",
+      "description": "Beauty places"
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "discount": "30%",
+      "image": "/gallery/singapur.jpg",
+      "title": "Beauty places",
+      "description": "Beauty places"
+    },
+    {
+      "id": "5",
+      "lang": "en",
+      "discount": "15%",
+      "image": "/gallery/sydney.webp",
+      "title": "Beauty places",
+      "description": "Beauty places"
+    },
+    {
+      "id": "6",
+      "lang": "en",
+      "discount": "25%",
+      "image": "/gallery/venecia.jpg",
+      "title": "Beauty places",
+      "description": "Beauty places"
+    },
+    {
+      "id": "7",
+      "lang": "am",
+      "discount": "15%",
+      "image": "/gallery/chicago.jpg",
+      "title": "Գեղեցիկ վայրեր",
+      "description": "Գեղեցիկ վայրեր"
+    },
+    {
+      "id": "8",
+      "lang": "am",
+      "discount": "20%",
+      "image": "/gallery/gongkong.jpg",
+      "title": "Գեղեցիկ վայրեր",
+      "description": "Գեղեցիկ վայրեր"
+    },
+    {
+      "id": "9",
+      "lang": "am",
+      "discount": "15%",
+      "image": "/gallery/maldivi.jpg",
+      "title": "Գեղեցիկ վայրեր",
+      "description": "Գեղեցիկ վայրեր"
+    },
+    {
+      "id": "10",
+      "lang": "am",
+      "discount": "30%",
+      "image": "/gallery/singapur.jpg",
+      "title": "Գեղեցիկ վայրեր",
+      "description": "Գեղեցիկ վայրեր"
+    },
+    {
+      "id": "11",
+      "lang": "am",
+      "discount": "15%",
+      "image": "/gallery/sydney.webp",
+      "title": "Գեղեցիկ վայրեր",
+      "description": "Գեղեցիկ վայրեր"
+    },
+    {
+      "id": "12",
+      "lang": "am",
+      "discount": "25%",
+      "image": "/gallery/venecia.jpg",
+      "title": "Գեղեցիկ վայրեր",
+      "description": "Գեղեցիկ վայրեր"
+    }
+  ]
+}
