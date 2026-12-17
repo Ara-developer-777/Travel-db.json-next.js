@@ -66,3 +66,30 @@
   color: white;
   cursor: pointer;
 }
+
+@media (max-width: 768px) {
+  .Gallery {
+    padding: 2.5rem 5%;
+    min-height: auto;
+  }
+
+  .Gallery .heading {
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+  }
+
+  .Gallery .container {
+    gap: 1.25rem;
+  }
+
+  .Gallery .container .item {
+    flex: 1 1 100%;
+    height: 16rem;
+  }
+}
+
+@media (hover: none) {
+  .Gallery .container .item .content {
+    opacity: 1;
+  }
+}

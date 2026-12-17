@@ -7,7 +7,9 @@
 .Details p{
     font-size: 20px;
     color: white;
-    width: 850px;
+    width: 100%;
+    max-width: 850px;
+    padding: 0 1.25rem;
     margin: auto;
     text-align: center;
     margin-top: 30px;
@@ -23,4 +25,11 @@
 .Details .stars .star{
     color: white;
     font-size: 24px;
+}
+
+@media (max-width: 768px) {
+    .Details p {
+        font-size: 16px;
+        padding: 0 1rem;
+    }
 }

@@ -16,10 +16,10 @@ footer .top {
 }
 
 footer .top .logo {
-    font-size: 25px;
-    color: white;
-    font-weight: 700;
-    font-family: cursive;
+  font-size: 25px;
+  color: white;
+  font-weight: 700;
+  font-family: cursive;
 }
 
 footer .social a img {
@@ -40,7 +40,7 @@ footer .contact {
 }
 
 footer .contact img{
-    width: 30px;
+  width: 30px;
 }
 
 footer .bottom {
@@ -48,4 +48,21 @@ footer .bottom {
   padding-top: 1rem;
   text-align: center;
   font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  footer {
+    padding: 16px;
+  }
+
+  footer .top {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  footer .bottom {
+    font-size: 0.85rem;
+  }
 }

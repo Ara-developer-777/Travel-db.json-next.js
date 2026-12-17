@@ -13,7 +13,6 @@ header {
 
 header .logo img {
   width: 120px;
-  
 }
 
 header nav {
@@ -85,4 +84,33 @@ header nav a {
   background: rgb(223, 223, 223);
   transform: scale(1.05);
   cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+  }
+
+  header .logo img {
+    width: 80px;
+  }
+
+  header nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  header nav a {
+    font-size: 12px;
+  }
+
+  .selected-lang img {
+    width: 28px;
+    margin-top: 0;
+  }
 }

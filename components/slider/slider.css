@@ -44,7 +44,6 @@
     text-shadow: 2px 2px 8px black;
     font-family: 'Poppins', sans-serif;
     font-weight: 400;
-
 }
 
 .controlers {
@@ -100,3 +99,29 @@
     background-color: rgba(255, 255, 255, 0.425);
 }
 
+@media (max-width: 768px) {
+    .slide h2 {
+        font-size: 2rem;
+        margin-top: 130px;
+        letter-spacing: 1px;
+        padding: 0 16px;
+    }
+
+    .slide p {
+        font-size: 1rem;
+        padding: 0 20px;
+    }
+
+    .arrow {
+        padding: 0 12px;
+    }
+
+    .arrow img {
+        height: 22px;
+        padding: 10px 0;
+    }
+
+    .controlers {
+        bottom: 30px;
+    }
+}
