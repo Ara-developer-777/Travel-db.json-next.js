@@ -4,15 +4,20 @@ import axios from "@/lib/api";
 export default async function ContactPage() {
   const lang = await Lang();
   const footer = (await axios.get(`footer?lang=${lang}`)).data[0];
+  const navbar = (await axios(`navbar?lang=${lang}`)).data;
+  const label = navbar.find((item) => item.route === "/contact")?.title || "Contact";
 
   return (
     <div className="page contact-page">
-      <h2>{footer.title}</h2>
-      {footer.contact.map((elem) => (
-        <p key={elem.id} className="contact-line">
-          {elem.text}
-        </p>
-      ))}
+      <h2>{label}</h2>
+      <div className="contact-list">
+        {footer.contact.map((elem) => (
+          <p key={elem.id} className="contact-line">
+            <img src={elem.image} alt="" />
+            <span>{elem.text}</span>
+          </p>
+        ))}
+      </div>
       <div className="contact-social">
         {footer.social_links.map((elem) => (
           <a key={elem.id} href={elem.url} target="_blank" rel="noreferrer">
@@ -20,6 +25,7 @@ export default async function ContactPage() {
           </a>
         ))}
       </div>
+      <p className="contact-credit">{footer.credit}</p>
     </div>
   );
 }

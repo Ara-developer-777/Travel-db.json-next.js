@@ -40,8 +40,15 @@ main{
 }
 
 .contact-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     font-size: 1.1rem;
     margin-bottom: 10px;
+}
+
+.contact-line img {
+    width: 24px;
 }
 
 .contact-social {
@@ -52,6 +59,12 @@ main{
 
 .contact-social img {
     width: 32px;
+}
+
+.contact-credit {
+    margin-top: 24px;
+    font-size: 0.9rem;
+    opacity: 0.8;
 }
 
 @media (max-width: 768px) {
