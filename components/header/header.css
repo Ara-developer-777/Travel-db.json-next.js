@@ -86,12 +86,18 @@ header nav a {
   cursor: pointer;
 }
 
+.menu-button,
+.sidebar,
+.sidebar-overlay {
+  display: none;
+}
+
 @media (max-width: 768px) {
   header {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     gap: 8px;
-    padding: 8px 16px;
+    padding: 10px 16px;
   }
 
   header .logo img {
@@ -99,18 +105,88 @@ header nav a {
   }
 
   header nav {
-    order: 3;
-    width: 100%;
-    justify-content: space-between;
-    gap: 8px;
-  }
-
-  header nav a {
-    font-size: 12px;
+    display: none;
   }
 
   .selected-lang img {
     width: 28px;
     margin-top: 0;
+  }
+
+  .menu-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    margin-left: auto;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .menu-button span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: rgb(0, 119, 119);
+    border-radius: 2px;
+  }
+
+  .sidebar-overlay.open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 1100;
+  }
+
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 250px;
+    max-width: 80vw;
+    background: white;
+    padding: 20px;
+    z-index: 1200;
+    transform: translateX(100%);
+    transition: transform 0.25s ease;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close {
+    align-self: flex-end;
+    background: transparent;
+    border: 0;
+    font-size: 34px;
+    line-height: 1;
+    color: rgb(0, 119, 119);
+    cursor: pointer;
+  }
+
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .sidebar-nav a {
+    padding: 12px 8px;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgb(0, 119, 119);
+    border-bottom: 1px solid rgba(0, 119, 119, 0.15);
   }
 }

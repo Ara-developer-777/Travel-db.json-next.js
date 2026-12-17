@@ -19,3 +19,43 @@ body{
 main{
     flex: 1 1 auto;
 }
+
+.page {
+    padding-top: 90px;
+    min-height: 60vh;
+}
+
+.contact-page {
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-bottom: 4rem;
+    font-family: "Poppins", sans-serif;
+    color: rgb(0, 119, 119);
+}
+
+.contact-page h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.contact-line {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.contact-social {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.contact-social img {
+    width: 32px;
+}
+
+@media (max-width: 768px) {
+    .page {
+        padding-top: 70px;
+    }
+}

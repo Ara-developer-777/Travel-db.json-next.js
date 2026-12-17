@@ -12,7 +12,7 @@ export default function Slider({data}) {
 
     useEffect(() => {
         const interval = setInterval(next, 5000)
-        return () => clearInterval(interval);
+        return () => clearInterval(interval)
     },[slide])
 
     const next = () => {
@@ -37,7 +37,7 @@ export default function Slider({data}) {
         <div>
             {
                 data.map((elem, index) => (
-                    <div key={elem.id} className={`slide ${slide === index ? 'active' : ''}`} style={{backgroundImage: `url(${elem.image})`}}></div>
+                    <div key={elem.id} className={`slide ${slide === index ? 'active' : ''}`} style={{backgroundImage: `url(${elem.image.startsWith("./") ? "/" + elem.image.slice(2) : elem.image})`}}></div>
                 ))
             }
         </div>
